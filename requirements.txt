@@ -1,0 +1,7 @@
+torch
+numpy
+tiktoken
+openai
+python-dotenv
+pydantic
+sentence-transformers
